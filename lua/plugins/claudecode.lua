@@ -4,7 +4,9 @@ vim.defer_fn(function()
     }, { confirm = false })
 
     local claude = require("claudecode")
-    claude.setup({})
+    claude.setup({
+        log_level = "warn",
+    })
 
     vim.keymap.set("n", "<leader>cc", "<cmd>ClaudeCode<cr>", { desc = "Toggle Claude" })
     vim.keymap.set("n", "<leader>cf", "<cmd>ClaudeCodeFocus<cr>", { desc = "Focus Claude" })
